@@ -3,7 +3,7 @@
   "name": "laurel",
   "displayName": "Laurel",
   "version": "0.1.0",
-  "description": "Your Laurel time entries and captured work activity in Antigravity. Read-only: see what you recorded and what Laurel captured for you.",
+  "description": "Your Laurel time entries and captured work activity in Antigravity. See what you recorded and what Laurel captured for you.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "What did Laurel capture for me yesterday?",

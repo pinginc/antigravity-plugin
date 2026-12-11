@@ -2,8 +2,6 @@
 
 Your own [Laurel](https://www.laurel.ai) time in [Google Antigravity](https://antigravity.google): the time entries you recorded and the work activity Laurel captured for you.
 
-Read-only. The plugin never creates or changes time entries.
-
 ## What's inside
 
 ```

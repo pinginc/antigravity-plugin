@@ -21,21 +21,3 @@ hours by day and by matter.
 ## Version
 
 0.1.0
-
-## Install
-
-From the repo root:
-
-```sh
-agy plugin install .
-```
-
-To reinstall after a change:
-
-```sh
-agy plugin uninstall laurel
-agy plugin install .
-agy plugin list
-```
-
-Then start a new `agy` session.

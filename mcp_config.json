@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "laurel": {
+      "url": "https://api.laurel.ai/mcp",
+      "oauth": {
+        "clientId": "TBD"
+      }
+    }
+  }
+}

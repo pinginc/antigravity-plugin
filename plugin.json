@@ -3,7 +3,7 @@
   "name": "laurel",
   "displayName": "Laurel",
   "version": "0.1.0",
-  "description": "Your Laurel time entries and captured work activity in Antigravity. See what you recorded and what Laurel captured for you.",
+  "description": "Record work, get insights about your time.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "What did Laurel capture for me yesterday?",
@@ -15,5 +15,11 @@
   },
   "homepage": "https://github.com/pinginc/antigravity-plugin",
   "repository": "https://github.com/pinginc/antigravity-plugin",
-  "keywords": ["timekeeping", "legal", "accounting", "billing", "laurel"]
+  "keywords": [
+    "timekeeping",
+    "legal",
+    "accounting",
+    "billing",
+    "laurel"
+  ]
 }

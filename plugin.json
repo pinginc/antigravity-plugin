@@ -15,6 +15,7 @@
   },
   "homepage": "https://github.com/pinginc/antigravity-plugin",
   "repository": "https://github.com/pinginc/antigravity-plugin",
+  "license": "Apache-2.0",
   "keywords": [
     "timekeeping",
     "legal",

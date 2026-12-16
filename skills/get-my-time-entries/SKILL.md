@@ -1,6 +1,6 @@
 ---
 name: get-my-time-entries
-description: Fetch the user's own recorded Laurel time entries (work date, narrative, duration, matter or engagement, work codes). Use when the user asks about their time entries, hours, billables, or what they recorded for a day, week or matter.
+description: Fetch the user's own recorded Laurel time entries (work date, narrative, duration, matter or engagement, work codes). Use when the user asks about their time entries, hours, billables, or what they recorded for a day, week or matter. Don't use for what Laurel captured or what the user actually worked on (use get-my-activities), for creating, editing or submitting time entries, or for other people's time.
 ---
 
 # Get my time entries

@@ -1,6 +1,6 @@
 ---
 name: get-my-activities
-description: Fetch the user's own Laurel captured activities (apps, documents, meetings, calls, timers) for a time window. Use when the user asks what Laurel captured for them, what they worked on, or what they did on a given day or week.
+description: Fetch the user's own Laurel captured activities (apps, documents, meetings, calls, timers) for a time window. Use when the user asks what Laurel captured for them, what they worked on, or what they did on a given day or week. Don't use for recorded time entries, hours or billables (use get-my-time-entries), for creating or editing anything in Laurel, or for other people's activity.
 ---
 
 # Get my activities

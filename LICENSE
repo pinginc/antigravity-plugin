@@ -1,75 +1,13 @@
-LAUREL ANTIGRAVITY PLUGIN LICENSE
+BSD 3-Clause License
 
-Copyright (c) 2026 Time By Ping, Inc. All rights reserved.
+Copyright (c) 2026 Time By Ping, Inc. 
 
-1. Scope and ownership.
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
 
-This license applies to the configuration files, prompts, skills, documentation,
-and other materials supplied by Time By Ping, Inc. ("Laurel") as part of the
-Laurel Antigravity plugin (the "Plugin"), except materials expressly identified
-as subject to separate terms. Laurel and its licensors retain ownership of the
-Plugin. Rights not expressly granted are reserved.
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
 
-2. Authorized use.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
 
-Subject to this license, Laurel grants its customers and their authorized users,
-and persons Laurel expressly authorizes for evaluation or testing, a limited,
-non-exclusive, worldwide, royalty-free license to download, install, copy,
-configure, and use the Plugin solely to connect to and use Laurel's services
-through Google Antigravity. Permitted use includes ordinary business use and
-providing professional services to clients. Configuration changes reasonably
-necessary for that authorized use are permitted.
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
 
-3. Hosting and distribution.
-
-Google and hosting or distribution providers designated by Laurel may retrieve,
-review, test, reproduce, cache, package, host, display, and distribute the Plugin
-and updates supplied by Laurel solely to support its review, listing,
-installation, updating, and authorized use through Google Antigravity. They may
-make technical packaging changes reasonably necessary for those purposes and
-use service providers acting on their behalf for those purposes. Copies must
-retain this license and applicable ownership notices. These permissions do not
-authorize substantive changes to the Plugin's functionality or instructions.
-
-4. Restrictions.
-
-Except as expressly permitted by this license, a separate agreement with Laurel,
-or applicable law, you may not sell, rent, sublicense, redistribute, modify, or
-create derivative works of the Plugin, incorporate its materials into another
-product or service, or use it for purposes other than those authorized above.
-You may not remove ownership notices or circumvent access restrictions. Nothing
-in this license limits permissions independently granted under the applicable
-terms governing the Plugin's public repository hosting.
-
-5. Services, data, and branding.
-
-Access to Laurel's services, APIs, and customer data remains subject to the
-applicable service agreements, account permissions, and authorizations. This
-license does not expand those rights or grant rights in Laurel's separate
-backend technology or customer data. Third-party services remain subject to
-their applicable terms. Laurel's name and logo may be displayed, as supplied,
-solely to identify the Plugin in connection with the permitted activities above.
-No other trademark rights or right to imply additional sponsorship or
-endorsement are granted.
-
-6. Disclaimer and liability.
-
-EXCEPT AS EXPRESSLY PROVIDED IN A SEPARATE AGREEMENT WITH LAUREL, THE PLUGIN IS
-PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OF ANY KIND, EXPRESS,
-IMPLIED, OR STATUTORY, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
-PURPOSE, TITLE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW,
-LAUREL AND ITS LICENSORS WILL NOT BE LIABLE UNDER THIS LICENSE FOR INDIRECT,
-INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR LOST
-PROFITS, REVENUE, OR DATA. THEIR TOTAL AGGREGATE LIABILITY UNDER THIS LICENSE
-WILL NOT EXCEED US $100. THIS SECTION DOES NOT LIMIT LIABILITY THAT CANNOT
-LAWFULLY BE LIMITED OR ALTER LIABILITY AGREED IN A SEPARATE AGREEMENT WITH
-LAUREL.
-
-7. Termination and separate agreements.
-
-Permissions under this license terminate if you materially breach it. Upon
-termination, you must stop exercising those permissions. A separate agreement
-with Laurel controls in the event of a conflict concerning the same subject
-matter. No provision of this license requires Laurel to provide continued
-service access, support, updates, or marketplace availability beyond its
-obligations under such an agreement.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

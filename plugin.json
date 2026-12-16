@@ -15,7 +15,7 @@
   },
   "homepage": "https://github.com/pinginc/antigravity-plugin",
   "repository": "https://github.com/pinginc/antigravity-plugin",
-  "license": "Proprietary",
+  "license": "BSD-3-Clause",
   "keywords": [
     "timekeeping",
     "legal",

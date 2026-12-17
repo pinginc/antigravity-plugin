@@ -1,6 +1,7 @@
 name: Co-Author Approval Check
 
 on:
+  workflow_call:
   pull_request:
     types: [opened, synchronize, reopened]
   pull_request_review:

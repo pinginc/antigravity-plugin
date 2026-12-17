@@ -1,0 +1,32 @@
+# Managed by pinginc/repos, which copies this file into every repo unless
+# repos.yml sets prDiagram: false. Do not edit it in a consuming repo.
+# Caller stub for the PR Diagram reusable workflow. All logic lives in
+# pinginc/actions/.github/workflows/pr-diagram.yml: it draws a before/after
+# page for the PR and uploads it to the PR's Artifacts tab.
+
+name: PR Diagram
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, labeled, edited]
+
+jobs:
+  # The job name makes the checks pr-diagram / draw and pr-diagram / publish, which pr-status leaves out.
+  pr-diagram:
+    # Other workflows add labels all the time; only diagram:sonnet redraws, so the rest start nothing.
+    # edited redraws only when the base branch changed (a new diff); title and body edits, which bots make often, start nothing.
+    if: >-
+      (github.event.action != 'labeled' || github.event.label.name == 'diagram:sonnet')
+      && (github.event.action != 'edited' || github.event.changes.base != null)
+    # The union of what the reusable workflow's jobs need: draw reads the checkout and the PR, publish writes the PR's artifact.
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: pinginc/actions/.github/workflows/pr-diagram.yml@main
+    # Exactly the secrets the reusable workflow declares, so no other repo or
+    # org secret reaches it.
+    secrets:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      PINGCI_APP_CLIENT_ID: ${{ secrets.PINGCI_APP_CLIENT_ID }}
+      PINGCI_APP_PRIVATE_KEY: ${{ secrets.PINGCI_APP_PRIVATE_KEY }}
+      PINGCI_TOKEN: ${{ secrets.PINGCI_TOKEN }}

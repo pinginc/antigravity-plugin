@@ -1,6 +1,19 @@
 name: Close stale PRs
 
 on:
+  workflow_call:
+    inputs:
+      dry-run:
+        description: Log what would happen without commenting, labeling, or closing
+        type: boolean
+        default: false
+    secrets:
+      PINGCI_APP_CLIENT_ID:
+        required: false
+      PINGCI_APP_PRIVATE_KEY:
+        required: false
+      PINGCI_TOKEN:
+        required: false
   schedule:
     # Weekdays after the 16:00 PT freeze window closes (PDT and PST), so the whole PT day counts.
     - cron: 37 0 * * 2-6

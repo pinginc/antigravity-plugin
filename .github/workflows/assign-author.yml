@@ -1,0 +1,39 @@
+name: Assign Author
+
+on:
+  workflow_call:
+    secrets:
+      PINGCI_APP_CLIENT_ID:
+        required: false
+      PINGCI_APP_PRIVATE_KEY:
+        required: false
+      PINGCI_TOKEN:
+        required: false
+  pull_request:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  add-author:
+    name: add-author
+    if: github.event.pull_request.assignee == null && github.repository != 'pinginc/actions'
+    runs-on: ${{ vars.PINGINC_RUNNER || 'namespace-profile-ubuntu-24-amd64-2c-4g' }}
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - id: token
+        if: github.event.pull_request.user.type == 'Bot'
+        uses: pinginc/actions/.github/actions/pingci-token@main
+        with:
+          app-client-id: ${{ secrets.PINGCI_APP_CLIENT_ID }}
+          app-private-key: ${{ secrets.PINGCI_APP_PRIVATE_KEY }}
+          fallback-token: ${{ secrets.PINGCI_TOKEN }}
+          permission-members: read
+          permission-pull-requests: write
+      - uses: pinginc/actions/.github/actions/assign-author@main
+        with:
+          github-token: ${{ steps.token.outputs.token || github.token }}

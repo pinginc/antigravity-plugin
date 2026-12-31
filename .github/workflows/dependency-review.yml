@@ -6,11 +6,28 @@ on:
   workflow_dispatch:
 
 jobs:
+  submit:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ${{ vars.PINGINC_RUNNER || 'namespace-profile-ubuntu-24-amd64-1c-2g' }}
+    permissions:
+      contents: write
+      pull-requests: read
+    outputs:
+      submitted: ${{ steps.requirements.outputs.submitted }}
+    steps:
+      - id: requirements
+        uses: pinginc/actions/.github/actions/submit-requirements@main
   generate:
+    needs: submit
+    if: ${{ !cancelled() }}
     runs-on: ${{ vars.PINGINC_RUNNER || 'namespace-profile-ubuntu-24-amd64-1c-2g' }}
     permissions:
       actions: read
       contents: read
       pull-requests: write
     steps:
+      - if: needs.submit.result == 'failure'
+        run: exit 1
       - uses: pinginc/actions/.github/actions/dependency-review@main
+        with:
+          retry-on-snapshot-warnings: ${{ needs.submit.outputs.submitted == 'true' }}
